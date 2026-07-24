@@ -1,0 +1,10 @@
+
+.click{
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    padding: 5px;
+    color: white;
+    background-color: #C97B36;
+    border:'none';
+}
